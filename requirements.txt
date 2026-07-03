@@ -1,0 +1,3 @@
+crewai
+pytz
+python_dotenv
